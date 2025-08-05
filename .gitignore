@@ -1,0 +1,18 @@
+# Generated game library file
+game_library.txt
+
+# User configuration with sensitive data
+config.txt
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor-specific files
+.vscode/
+.idea/
+*.swp
+*~

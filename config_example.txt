@@ -1,0 +1,7 @@
+# Steam Web API configuration
+# 1. Get your API key from: https://steamcommunity.com/dev/apikey
+# 2. Find your Steam ID using: https://steamid.io/
+# 3. Copy this file to config.txt and replace the placeholder values
+
+steam_api_key: YOUR_STEAM_API_KEY_HERE
+steam_id: YOUR_STEAM_ID_HERE
